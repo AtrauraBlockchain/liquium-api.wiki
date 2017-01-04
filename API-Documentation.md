@@ -33,7 +33,9 @@ curl -i http://localhost:8080/api/organization/0x5b1869d9a4c187f2eaa108f3062412e
 ### Success 200
 
 `categories` - JSON Object with `idCategory` as key and a JSON object with the category data as value.
+
 `polls` - JSON Object with `idPoll` as key and a JSON object with the poll data as value.
+
 `delegates` - JSON Object with `idDelegate` as key and a JSON object with the delegate data as value.
 
 If the `voter` address is provided the data returned will include the voter's related information with every category, poll and delegate.
