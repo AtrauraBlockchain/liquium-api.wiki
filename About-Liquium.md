@@ -19,12 +19,9 @@ You can read more about Ethereum at [Wikipedia](https://en.wikipedia.org/wiki/Et
 ### Which elements form Liquium?
 Liquium is formed by 4 key elements:
 - [Ethereum Smart Contracts](https://github.com/AtrauraBlockchain/liquium-contracts).
-- [Ionic App for Voters](https://github.com/AtrauraBlockchain/liquium-mobile).
-- [Ethereum Library for the Ionic App](https://github.com/AtrauraBlockchain/liquium-mobilelib/).
+- [Ionic App for Voters](https://github.com/AtrauraBlockchain/liquium-mobile-voter).
+- [Ionic App for Delegates](https://github.com/AtrauraBlockchain/liquium-mobile-delegate).
 - [Dashboard for managing organization's polls and census](https://github.com/AtrauraBlockchain/liquium-manager).
 - [Node.js server as an Ethereum gateway](https://github.com/AtrauraBlockchain/liquium-api).
 
 If you need more information about them, we include a README.md for every one of this components.
-
-### Can I give a try?
-Of course you can! We'll upload some tutorials on how to set your own polling system soon.
